@@ -1,6 +1,8 @@
 # DeployVera for AI agents
 
 [![mcptry](https://mcptry.com/badge/com.deployvera/mcp)](https://mcptry.com/servers/com.deployvera/mcp)
+[![deployvera/deployvera-mcp MCP server](https://glama.ai/mcp/servers/deployvera/deployvera-mcp/badges/score.svg)](https://glama.ai/mcp/servers/deployvera/deployvera-mcp)
+[![DeployVera MCP connector](https://glama.ai/mcp/connectors/com.deployvera/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.deployvera/mcp)
 
 <img src="assets/logo.png" alt="DeployVera" width="96" align="right">
 
