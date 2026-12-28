@@ -6,7 +6,7 @@
 
 <img src="assets/logo.png" alt="DeployVera" width="96" align="right">
 
-Connect coding agents (Claude Code, Cursor, VS Code, Codex and any other MCP client) to your existing [DeployVera](https://deployvera.com) projects. The agent can list projects, deploy, follow builds, read logs, get a plain-language explanation of a failed build, check managed databases, manage environment variables, create new projects and connect custom domains (both with browser approval). It uses DeployVera's hosted MCP server at `https://mcp.deployvera.com/mcp` (Streamable HTTP), listed in the official MCP Registry as `com.deployvera/mcp`. This repository also contains a Claude Code plugin with a deploy workflow skill, plus Cursor and Gemini CLI manifests.
+Connect coding agents (Claude Code, Cursor, VS Code, Codex and any other MCP client) to your existing [DeployVera](https://deployvera.com/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=deployvera-mcp) projects. The agent can list projects, deploy, follow builds, read logs, get a plain-language explanation of a failed build, check managed databases, manage environment variables, create new projects and connect custom domains (both with browser approval). It uses DeployVera's hosted MCP server at `https://mcp.deployvera.com/mcp` (Streamable HTTP), listed in the official MCP Registry as `com.deployvera/mcp`. This repository also contains a Claude Code plugin with a deploy workflow skill, plus Cursor and Gemini CLI manifests.
 
 ## Get a token (only for token-based setups)
 
@@ -172,9 +172,9 @@ When approval is needed, the agent shows you a link that opens on `https://deplo
 
 ## Links
 
-- Website: <https://deployvera.com>
+- Website: [deployvera.com](https://deployvera.com/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=deployvera-mcp)
 - Panel: <https://deployvera.com/clientarea>
-- Documentation: <https://deployvera.com/docs/en/quickstart>
+- Documentation: [deployvera.com/docs](https://deployvera.com/docs/en/quickstart?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=deployvera-mcp)
 - Privacy policy: <https://deployvera.com/legal/privacy-policy>
 - Terms of service: <https://deployvera.com/legal/terms-of-service>
 - Support: <support@deployvera.com>
